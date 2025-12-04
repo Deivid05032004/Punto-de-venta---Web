@@ -1,21 +1,73 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\MY PC\\source\\repos\\Billing\\",
+  "WorkspaceRootPath": "C:\\Users\\Damian\\Desktop\\Punto-de-venta---Web\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{5E4BEB33-5FE6-4AA1-9FA4-BF1AFB85517A}|Billing.Sales.Backend.UseCases\\Billing.Sales.Backend.UseCases.csproj|c:\\users\\my pc\\source\\repos\\billing\\billing.sales.backend.usecases\\orderdetailinteractor\\createorderdetailinteractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{83FAE984-D2AA-460C-A2C6-83E6DFEBE3B9}|Billing.Sales.Backend.Repositories\\Billing.Sales.Backend.Repositories.csproj|c:\\users\\damian\\desktop\\punto-de-venta---web\\billing.sales.backend.repositories\\repositories\\userrepositorycommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83FAE984-D2AA-460C-A2C6-83E6DFEBE3B9}|Billing.Sales.Backend.Repositories\\Billing.Sales.Backend.Repositories.csproj|solutionrelative:billing.sales.backend.repositories\\repositories\\userrepositorycommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83FAE984-D2AA-460C-A2C6-83E6DFEBE3B9}|Billing.Sales.Backend.Repositories\\Billing.Sales.Backend.Repositories.csproj|c:\\users\\damian\\desktop\\punto-de-venta---web\\billing.sales.backend.repositories\\interfaces\\iuserbillingsalescommanddatacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83FAE984-D2AA-460C-A2C6-83E6DFEBE3B9}|Billing.Sales.Backend.Repositories\\Billing.Sales.Backend.Repositories.csproj|solutionrelative:billing.sales.backend.repositories\\interfaces\\iuserbillingsalescommanddatacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83FAE984-D2AA-460C-A2C6-83E6DFEBE3B9}|Billing.Sales.Backend.Repositories\\Billing.Sales.Backend.Repositories.csproj|c:\\users\\damian\\desktop\\punto-de-venta---web\\billing.sales.backend.repositories\\interfaces\\ibillingsalescommanddatacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83FAE984-D2AA-460C-A2C6-83E6DFEBE3B9}|Billing.Sales.Backend.Repositories\\Billing.Sales.Backend.Repositories.csproj|solutionrelative:billing.sales.backend.repositories\\interfaces\\ibillingsalescommanddatacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FFC9AD8-77D1-4085-8E8E-6DDF27D4FBA4}|Billing.Sales.Backend.BusinessObjects\\Billing.Sales.Backend.BusinessObjects.csproj|c:\\users\\damian\\desktop\\punto-de-venta---web\\billing.sales.backend.businessobjects\\interfaces\\authports\\iauthoutputport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FFC9AD8-77D1-4085-8E8E-6DDF27D4FBA4}|Billing.Sales.Backend.BusinessObjects\\Billing.Sales.Backend.BusinessObjects.csproj|solutionrelative:billing.sales.backend.businessobjects\\interfaces\\authports\\iauthoutputport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E4BEB33-5FE6-4AA1-9FA4-BF1AFB85517A}|Billing.Sales.Backend.UseCases\\Billing.Sales.Backend.UseCases.csproj|c:\\users\\damian\\desktop\\punto-de-venta---web\\billing.sales.backend.usecases\\authinteractor\\authinteractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E4BEB33-5FE6-4AA1-9FA4-BF1AFB85517A}|Billing.Sales.Backend.UseCases\\Billing.Sales.Backend.UseCases.csproj|solutionrelative:billing.sales.backend.usecases\\authinteractor\\authinteractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FFC9AD8-77D1-4085-8E8E-6DDF27D4FBA4}|Billing.Sales.Backend.BusinessObjects\\Billing.Sales.Backend.BusinessObjects.csproj|c:\\users\\damian\\desktop\\punto-de-venta---web\\billing.sales.backend.businessobjects\\interfaces\\authports\\iauthinputport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FFC9AD8-77D1-4085-8E8E-6DDF27D4FBA4}|Billing.Sales.Backend.BusinessObjects\\Billing.Sales.Backend.BusinessObjects.csproj|solutionrelative:billing.sales.backend.businessobjects\\interfaces\\authports\\iauthinputport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FFC9AD8-77D1-4085-8E8E-6DDF27D4FBA4}|Billing.Sales.Backend.BusinessObjects\\Billing.Sales.Backend.BusinessObjects.csproj|c:\\users\\damian\\desktop\\punto-de-venta---web\\billing.sales.backend.businessobjects\\pocoentities\\authentitie\\registeruser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FFC9AD8-77D1-4085-8E8E-6DDF27D4FBA4}|Billing.Sales.Backend.BusinessObjects\\Billing.Sales.Backend.BusinessObjects.csproj|solutionrelative:billing.sales.backend.businessobjects\\pocoentities\\authentitie\\registeruser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FFC9AD8-77D1-4085-8E8E-6DDF27D4FBA4}|Billing.Sales.Backend.BusinessObjects\\Billing.Sales.Backend.BusinessObjects.csproj|c:\\users\\damian\\desktop\\punto-de-venta---web\\billing.sales.backend.businessobjects\\pocoentities\\authentitie\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FFC9AD8-77D1-4085-8E8E-6DDF27D4FBA4}|Billing.Sales.Backend.BusinessObjects\\Billing.Sales.Backend.BusinessObjects.csproj|solutionrelative:billing.sales.backend.businessobjects\\pocoentities\\authentitie\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FFC9AD8-77D1-4085-8E8E-6DDF27D4FBA4}|Billing.Sales.Backend.BusinessObjects\\Billing.Sales.Backend.BusinessObjects.csproj|c:\\users\\damian\\desktop\\punto-de-venta---web\\billing.sales.backend.businessobjects\\pocoentities\\authentitie\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FFC9AD8-77D1-4085-8E8E-6DDF27D4FBA4}|Billing.Sales.Backend.BusinessObjects\\Billing.Sales.Backend.BusinessObjects.csproj|solutionrelative:billing.sales.backend.businessobjects\\pocoentities\\authentitie\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FFC9AD8-77D1-4085-8E8E-6DDF27D4FBA4}|Billing.Sales.Backend.BusinessObjects\\Billing.Sales.Backend.BusinessObjects.csproj|c:\\users\\damian\\desktop\\punto-de-venta---web\\billing.sales.backend.businessobjects\\pocoentities\\authentitie\\updateuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FFC9AD8-77D1-4085-8E8E-6DDF27D4FBA4}|Billing.Sales.Backend.BusinessObjects\\Billing.Sales.Backend.BusinessObjects.csproj|solutionrelative:billing.sales.backend.businessobjects\\pocoentities\\authentitie\\updateuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FFC9AD8-77D1-4085-8E8E-6DDF27D4FBA4}|Billing.Sales.Backend.BusinessObjects\\Billing.Sales.Backend.BusinessObjects.csproj|c:\\users\\damian\\desktop\\punto-de-venta---web\\billing.sales.backend.businessobjects\\pocoentities\\authentitie\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FFC9AD8-77D1-4085-8E8E-6DDF27D4FBA4}|Billing.Sales.Backend.BusinessObjects\\Billing.Sales.Backend.BusinessObjects.csproj|solutionrelative:billing.sales.backend.businessobjects\\pocoentities\\authentitie\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FFC9AD8-77D1-4085-8E8E-6DDF27D4FBA4}|Billing.Sales.Backend.BusinessObjects\\Billing.Sales.Backend.BusinessObjects.csproj|c:\\users\\damian\\desktop\\punto-de-venta---web\\billing.sales.backend.businessobjects\\pocoentities\\authentitie\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FFC9AD8-77D1-4085-8E8E-6DDF27D4FBA4}|Billing.Sales.Backend.BusinessObjects\\Billing.Sales.Backend.BusinessObjects.csproj|solutionrelative:billing.sales.backend.businessobjects\\pocoentities\\authentitie\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FFC9AD8-77D1-4085-8E8E-6DDF27D4FBA4}|Billing.Sales.Backend.BusinessObjects\\Billing.Sales.Backend.BusinessObjects.csproj|c:\\users\\damian\\desktop\\punto-de-venta---web\\billing.sales.backend.businessobjects\\pocoentities\\authentitie\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FFC9AD8-77D1-4085-8E8E-6DDF27D4FBA4}|Billing.Sales.Backend.BusinessObjects\\Billing.Sales.Backend.BusinessObjects.csproj|solutionrelative:billing.sales.backend.businessobjects\\pocoentities\\authentitie\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E4BEB33-5FE6-4AA1-9FA4-BF1AFB85517A}|Billing.Sales.Backend.UseCases\\Billing.Sales.Backend.UseCases.csproj|c:\\users\\damian\\desktop\\punto-de-venta---web\\billing.sales.backend.usecases\\orderdetailinteractor\\createorderdetailinteractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5E4BEB33-5FE6-4AA1-9FA4-BF1AFB85517A}|Billing.Sales.Backend.UseCases\\Billing.Sales.Backend.UseCases.csproj|solutionrelative:billing.sales.backend.usecases\\orderdetailinteractor\\createorderdetailinteractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5E4BEB33-5FE6-4AA1-9FA4-BF1AFB85517A}|Billing.Sales.Backend.UseCases\\Billing.Sales.Backend.UseCases.csproj|c:\\users\\my pc\\source\\repos\\billing\\billing.sales.backend.usecases\\custoerinteractor\\createcustomerinteractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{5E4BEB33-5FE6-4AA1-9FA4-BF1AFB85517A}|Billing.Sales.Backend.UseCases\\Billing.Sales.Backend.UseCases.csproj|c:\\users\\damian\\desktop\\punto-de-venta---web\\billing.sales.backend.usecases\\custoerinteractor\\createcustomerinteractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5E4BEB33-5FE6-4AA1-9FA4-BF1AFB85517A}|Billing.Sales.Backend.UseCases\\Billing.Sales.Backend.UseCases.csproj|solutionrelative:billing.sales.backend.usecases\\custoerinteractor\\createcustomerinteractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5E4BEB33-5FE6-4AA1-9FA4-BF1AFB85517A}|Billing.Sales.Backend.UseCases\\Billing.Sales.Backend.UseCases.csproj|c:\\users\\my pc\\source\\repos\\billing\\billing.sales.backend.usecases\\orderinteractor\\createorderinteractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{5E4BEB33-5FE6-4AA1-9FA4-BF1AFB85517A}|Billing.Sales.Backend.UseCases\\Billing.Sales.Backend.UseCases.csproj|c:\\users\\damian\\desktop\\punto-de-venta---web\\billing.sales.backend.usecases\\orderinteractor\\createorderinteractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5E4BEB33-5FE6-4AA1-9FA4-BF1AFB85517A}|Billing.Sales.Backend.UseCases\\Billing.Sales.Backend.UseCases.csproj|solutionrelative:billing.sales.backend.usecases\\orderinteractor\\createorderinteractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5E4BEB33-5FE6-4AA1-9FA4-BF1AFB85517A}|Billing.Sales.Backend.UseCases\\Billing.Sales.Backend.UseCases.csproj|c:\\users\\my pc\\source\\repos\\billing\\billing.sales.backend.usecases\\productinteractor\\createproductinteractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{5E4BEB33-5FE6-4AA1-9FA4-BF1AFB85517A}|Billing.Sales.Backend.UseCases\\Billing.Sales.Backend.UseCases.csproj|c:\\users\\damian\\desktop\\punto-de-venta---web\\billing.sales.backend.usecases\\productinteractor\\createproductinteractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5E4BEB33-5FE6-4AA1-9FA4-BF1AFB85517A}|Billing.Sales.Backend.UseCases\\Billing.Sales.Backend.UseCases.csproj|solutionrelative:billing.sales.backend.usecases\\productinteractor\\createproductinteractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -26,44 +78,208 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
-              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{51d8ca1e-4698-404c-a37b-a4a41603557b}"
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
             },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
             },
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "CreateCustomerInteractor.cs",
-              "DocumentMoniker": "C:\\Users\\MY PC\\source\\repos\\Billing\\Billing.Sales.Backend.UseCases\\CustoerInteractor\\CreateCustomerInteractor.cs",
-              "RelativeDocumentMoniker": "Billing.Sales.Backend.UseCases\\CustoerInteractor\\CreateCustomerInteractor.cs",
-              "ToolTip": "C:\\Users\\MY PC\\source\\repos\\Billing\\Billing.Sales.Backend.UseCases\\CustoerInteractor\\CreateCustomerInteractor.cs",
-              "RelativeToolTip": "Billing.Sales.Backend.UseCases\\CustoerInteractor\\CreateCustomerInteractor.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAAAAAAAAAAAA==",
+              "Title": "IUserBillingSalesCommandDataContext.cs",
+              "DocumentMoniker": "C:\\Users\\Damian\\Desktop\\Punto-de-venta---Web\\Billing.Sales.Backend.Repositories\\Interfaces\\IUserBillingSalesCommandDataContext.cs",
+              "RelativeDocumentMoniker": "Billing.Sales.Backend.Repositories\\Interfaces\\IUserBillingSalesCommandDataContext.cs",
+              "ToolTip": "C:\\Users\\Damian\\Desktop\\Punto-de-venta---Web\\Billing.Sales.Backend.Repositories\\Interfaces\\IUserBillingSalesCommandDataContext.cs",
+              "RelativeToolTip": "Billing.Sales.Backend.Repositories\\Interfaces\\IUserBillingSalesCommandDataContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-04T19:17:41.939Z",
+              "WhenOpened": "2025-12-04T20:22:39.497Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "UserRepositoryCommands.cs",
+              "DocumentMoniker": "C:\\Users\\Damian\\Desktop\\Punto-de-venta---Web\\Billing.Sales.Backend.Repositories\\Repositories\\UserRepositoryCommands.cs",
+              "RelativeDocumentMoniker": "Billing.Sales.Backend.Repositories\\Repositories\\UserRepositoryCommands.cs",
+              "ToolTip": "C:\\Users\\Damian\\Desktop\\Punto-de-venta---Web\\Billing.Sales.Backend.Repositories\\Repositories\\UserRepositoryCommands.cs",
+              "RelativeToolTip": "Billing.Sales.Backend.Repositories\\Repositories\\UserRepositoryCommands.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T20:25:25.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IBillingSalesCommandDataContext.cs",
+              "DocumentMoniker": "C:\\Users\\Damian\\Desktop\\Punto-de-venta---Web\\Billing.Sales.Backend.Repositories\\Interfaces\\IBillingSalesCommandDataContext.cs",
+              "RelativeDocumentMoniker": "Billing.Sales.Backend.Repositories\\Interfaces\\IBillingSalesCommandDataContext.cs",
+              "ToolTip": "C:\\Users\\Damian\\Desktop\\Punto-de-venta---Web\\Billing.Sales.Backend.Repositories\\Interfaces\\IBillingSalesCommandDataContext.cs",
+              "RelativeToolTip": "Billing.Sales.Backend.Repositories\\Interfaces\\IBillingSalesCommandDataContext.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T20:24:11.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IAuthInputPort.cs",
+              "DocumentMoniker": "C:\\Users\\Damian\\Desktop\\Punto-de-venta---Web\\Billing.Sales.Backend.BusinessObjects\\Interfaces\\AuthPorts\\IAuthInputPort.cs",
+              "RelativeDocumentMoniker": "Billing.Sales.Backend.BusinessObjects\\Interfaces\\AuthPorts\\IAuthInputPort.cs",
+              "ToolTip": "C:\\Users\\Damian\\Desktop\\Punto-de-venta---Web\\Billing.Sales.Backend.BusinessObjects\\Interfaces\\AuthPorts\\IAuthInputPort.cs",
+              "RelativeToolTip": "Billing.Sales.Backend.BusinessObjects\\Interfaces\\AuthPorts\\IAuthInputPort.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAjwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T19:25:28.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthInteractor.cs",
+              "DocumentMoniker": "C:\\Users\\Damian\\Desktop\\Punto-de-venta---Web\\Billing.Sales.Backend.UseCases\\AuthInteractor\\AuthInteractor.cs",
+              "RelativeDocumentMoniker": "Billing.Sales.Backend.UseCases\\AuthInteractor\\AuthInteractor.cs",
+              "ToolTip": "C:\\Users\\Damian\\Desktop\\Punto-de-venta---Web\\Billing.Sales.Backend.UseCases\\AuthInteractor\\AuthInteractor.cs",
+              "RelativeToolTip": "Billing.Sales.Backend.UseCases\\AuthInteractor\\AuthInteractor.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAowHoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T19:35:18.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IAuthOutputPort.cs",
+              "DocumentMoniker": "C:\\Users\\Damian\\Desktop\\Punto-de-venta---Web\\Billing.Sales.Backend.BusinessObjects\\Interfaces\\AuthPorts\\IAuthOutputPort.cs",
+              "RelativeDocumentMoniker": "Billing.Sales.Backend.BusinessObjects\\Interfaces\\AuthPorts\\IAuthOutputPort.cs",
+              "ToolTip": "C:\\Users\\Damian\\Desktop\\Punto-de-venta---Web\\Billing.Sales.Backend.BusinessObjects\\Interfaces\\AuthPorts\\IAuthOutputPort.cs",
+              "RelativeToolTip": "Billing.Sales.Backend.BusinessObjects\\Interfaces\\AuthPorts\\IAuthOutputPort.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T19:55:14.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RegisterUser.cs",
+              "DocumentMoniker": "C:\\Users\\Damian\\Desktop\\Punto-de-venta---Web\\Billing.Sales.Backend.BusinessObjects\\POCOEntities\\AuthEntitie\\RegisterUser.cs",
+              "RelativeDocumentMoniker": "Billing.Sales.Backend.BusinessObjects\\POCOEntities\\AuthEntitie\\RegisterUser.cs",
+              "ToolTip": "C:\\Users\\Damian\\Desktop\\Punto-de-venta---Web\\Billing.Sales.Backend.BusinessObjects\\POCOEntities\\AuthEntitie\\RegisterUser.cs",
+              "RelativeToolTip": "Billing.Sales.Backend.BusinessObjects\\POCOEntities\\AuthEntitie\\RegisterUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T19:50:51.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Damian\\Desktop\\Punto-de-venta---Web\\Billing.Sales.Backend.BusinessObjects\\POCOEntities\\AuthEntitie\\LoginResponse.cs",
+              "RelativeDocumentMoniker": "Billing.Sales.Backend.BusinessObjects\\POCOEntities\\AuthEntitie\\LoginResponse.cs",
+              "ToolTip": "C:\\Users\\Damian\\Desktop\\Punto-de-venta---Web\\Billing.Sales.Backend.BusinessObjects\\POCOEntities\\AuthEntitie\\LoginResponse.cs",
+              "RelativeToolTip": "Billing.Sales.Backend.BusinessObjects\\POCOEntities\\AuthEntitie\\LoginResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T19:27:31.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Damian\\Desktop\\Punto-de-venta---Web\\Billing.Sales.Backend.BusinessObjects\\POCOEntities\\AuthEntitie\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "Billing.Sales.Backend.BusinessObjects\\POCOEntities\\AuthEntitie\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\Damian\\Desktop\\Punto-de-venta---Web\\Billing.Sales.Backend.BusinessObjects\\POCOEntities\\AuthEntitie\\LoginRequest.cs",
+              "RelativeToolTip": "Billing.Sales.Backend.BusinessObjects\\POCOEntities\\AuthEntitie\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T19:26:56.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UpdateUserDto.cs",
+              "DocumentMoniker": "C:\\Users\\Damian\\Desktop\\Punto-de-venta---Web\\Billing.Sales.Backend.BusinessObjects\\POCOEntities\\AuthEntitie\\UpdateUserDto.cs",
+              "RelativeDocumentMoniker": "Billing.Sales.Backend.BusinessObjects\\POCOEntities\\AuthEntitie\\UpdateUserDto.cs",
+              "ToolTip": "C:\\Users\\Damian\\Desktop\\Punto-de-venta---Web\\Billing.Sales.Backend.BusinessObjects\\POCOEntities\\AuthEntitie\\UpdateUserDto.cs",
+              "RelativeToolTip": "Billing.Sales.Backend.BusinessObjects\\POCOEntities\\AuthEntitie\\UpdateUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T19:32:29.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\Damian\\Desktop\\Punto-de-venta---Web\\Billing.Sales.Backend.BusinessObjects\\POCOEntities\\AuthEntitie\\Role.cs",
+              "RelativeDocumentMoniker": "Billing.Sales.Backend.BusinessObjects\\POCOEntities\\AuthEntitie\\Role.cs",
+              "ToolTip": "C:\\Users\\Damian\\Desktop\\Punto-de-venta---Web\\Billing.Sales.Backend.BusinessObjects\\POCOEntities\\AuthEntitie\\Role.cs",
+              "RelativeToolTip": "Billing.Sales.Backend.BusinessObjects\\POCOEntities\\AuthEntitie\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T19:28:03.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Damian\\Desktop\\Punto-de-venta---Web\\Billing.Sales.Backend.BusinessObjects\\POCOEntities\\AuthEntitie\\User.cs",
+              "RelativeDocumentMoniker": "Billing.Sales.Backend.BusinessObjects\\POCOEntities\\AuthEntitie\\User.cs",
+              "ToolTip": "C:\\Users\\Damian\\Desktop\\Punto-de-venta---Web\\Billing.Sales.Backend.BusinessObjects\\POCOEntities\\AuthEntitie\\User.cs",
+              "RelativeToolTip": "Billing.Sales.Backend.BusinessObjects\\POCOEntities\\AuthEntitie\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T19:30:54.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "C:\\Users\\Damian\\Desktop\\Punto-de-venta---Web\\Billing.Sales.Backend.BusinessObjects\\POCOEntities\\AuthEntitie\\UserRole.cs",
+              "RelativeDocumentMoniker": "Billing.Sales.Backend.BusinessObjects\\POCOEntities\\AuthEntitie\\UserRole.cs",
+              "ToolTip": "C:\\Users\\Damian\\Desktop\\Punto-de-venta---Web\\Billing.Sales.Backend.BusinessObjects\\POCOEntities\\AuthEntitie\\UserRole.cs",
+              "RelativeToolTip": "Billing.Sales.Backend.BusinessObjects\\POCOEntities\\AuthEntitie\\UserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T19:30:02.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CreateCustomerInteractor.cs",
+              "DocumentMoniker": "C:\\Users\\Damian\\Desktop\\Punto-de-venta---Web\\Billing.Sales.Backend.UseCases\\CustoerInteractor\\CreateCustomerInteractor.cs",
+              "RelativeDocumentMoniker": "Billing.Sales.Backend.UseCases\\CustoerInteractor\\CreateCustomerInteractor.cs",
+              "ToolTip": "C:\\Users\\Damian\\Desktop\\Punto-de-venta---Web\\Billing.Sales.Backend.UseCases\\CustoerInteractor\\CreateCustomerInteractor.cs",
+              "RelativeToolTip": "Billing.Sales.Backend.UseCases\\CustoerInteractor\\CreateCustomerInteractor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T19:17:41.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
               "Title": "CreateOrderDetailInteractor.cs",
-              "DocumentMoniker": "C:\\Users\\MY PC\\source\\repos\\Billing\\Billing.Sales.Backend.UseCases\\OrderDetailInteractor\\CreateOrderDetailInteractor.cs",
+              "DocumentMoniker": "C:\\Users\\Damian\\Desktop\\Punto-de-venta---Web\\Billing.Sales.Backend.UseCases\\OrderDetailInteractor\\CreateOrderDetailInteractor.cs",
               "RelativeDocumentMoniker": "Billing.Sales.Backend.UseCases\\OrderDetailInteractor\\CreateOrderDetailInteractor.cs",
-              "ToolTip": "C:\\Users\\MY PC\\source\\repos\\Billing\\Billing.Sales.Backend.UseCases\\OrderDetailInteractor\\CreateOrderDetailInteractor.cs",
+              "ToolTip": "C:\\Users\\Damian\\Desktop\\Punto-de-venta---Web\\Billing.Sales.Backend.UseCases\\OrderDetailInteractor\\CreateOrderDetailInteractor.cs",
               "RelativeToolTip": "Billing.Sales.Backend.UseCases\\OrderDetailInteractor\\CreateOrderDetailInteractor.cs",
               "ViewState": "AgIAABgAAAAAAAAAAAAYwB4AAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -71,40 +287,32 @@
               "EditorCaption": ""
             },
             {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "CreateOrderInteractor.cs",
-              "DocumentMoniker": "C:\\Users\\MY PC\\source\\repos\\Billing\\Billing.Sales.Backend.UseCases\\OrderInteractor\\CreateOrderInteractor.cs",
-              "RelativeDocumentMoniker": "Billing.Sales.Backend.UseCases\\OrderInteractor\\CreateOrderInteractor.cs",
-              "ToolTip": "C:\\Users\\MY PC\\source\\repos\\Billing\\Billing.Sales.Backend.UseCases\\OrderInteractor\\CreateOrderInteractor.cs",
-              "RelativeToolTip": "Billing.Sales.Backend.UseCases\\OrderInteractor\\CreateOrderInteractor.cs",
-              "ViewState": "AgIAACwAAAAAAAAAAAAgwAMAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-04T19:03:44.674Z",
-              "EditorCaption": ""
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 15,
+              "Title": "CreateOrderInteractor.cs",
+              "DocumentMoniker": "C:\\Users\\Damian\\Desktop\\Punto-de-venta---Web\\Billing.Sales.Backend.UseCases\\OrderInteractor\\CreateOrderInteractor.cs",
+              "RelativeDocumentMoniker": "Billing.Sales.Backend.UseCases\\OrderInteractor\\CreateOrderInteractor.cs",
+              "ToolTip": "C:\\Users\\Damian\\Desktop\\Punto-de-venta---Web\\Billing.Sales.Backend.UseCases\\OrderInteractor\\CreateOrderInteractor.cs",
+              "RelativeToolTip": "Billing.Sales.Backend.UseCases\\OrderInteractor\\CreateOrderInteractor.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAgwAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T19:03:44.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
               "Title": "CreateProductInteractor.cs",
-              "DocumentMoniker": "C:\\Users\\MY PC\\source\\repos\\Billing\\Billing.Sales.Backend.UseCases\\ProductInteractor\\CreateProductInteractor.cs",
+              "DocumentMoniker": "C:\\Users\\Damian\\Desktop\\Punto-de-venta---Web\\Billing.Sales.Backend.UseCases\\ProductInteractor\\CreateProductInteractor.cs",
               "RelativeDocumentMoniker": "Billing.Sales.Backend.UseCases\\ProductInteractor\\CreateProductInteractor.cs",
-              "ToolTip": "C:\\Users\\MY PC\\source\\repos\\Billing\\Billing.Sales.Backend.UseCases\\ProductInteractor\\CreateProductInteractor.cs",
+              "ToolTip": "C:\\Users\\Damian\\Desktop\\Punto-de-venta---Web\\Billing.Sales.Backend.UseCases\\ProductInteractor\\CreateProductInteractor.cs",
               "RelativeToolTip": "Billing.Sales.Backend.UseCases\\ProductInteractor\\CreateProductInteractor.cs",
               "ViewState": "AgIAACsAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-04T19:03:25.924Z",
-              "EditorCaption": ""
-            }
-          ]
-        },
-        {
-          "DockedWidth": 874,
-          "SelectedChildIndex": -1,
-          "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+              "WhenOpened": "2025-12-04T19:03:25.924Z"
             }
           ]
         }
