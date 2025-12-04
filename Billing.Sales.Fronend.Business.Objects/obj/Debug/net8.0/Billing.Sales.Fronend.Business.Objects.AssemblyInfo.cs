@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Billing.Sales.Fronend.Business.Objects")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+625b9234962fb218ec99945f4fe8b7cc495cd3c9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+34886a9e3cc13b6b9b77ab08d6fc3a6a393a40a1")]
 [assembly: System.Reflection.AssemblyProductAttribute("Billing.Sales.Fronend.Business.Objects")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Billing.Sales.Fronend.Business.Objects")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

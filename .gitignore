@@ -1,0 +1,17 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.cache
+*.dbmdl
+
+# Build outputs
+bin/
+obj/
+*.dll
+*.pdb
+
+# Dotnet
+*.FileListAbsolute.txt
+*.sourcelink.json
+

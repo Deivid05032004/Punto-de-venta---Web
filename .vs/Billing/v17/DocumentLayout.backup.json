@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\MY PC\\source\\repos\\Billing\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{D733424C-ABEB-486F-942A-B2D4B0880C94}|NewFolder1{D733424C-ABEB-486F-942A-B2D4B0880C94}|C:\\Users\\MY PC\\source\\repos\\Billing\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{D733424C-ABEB-486F-942A-B2D4B0880C94}|NewFolder1{D733424C-ABEB-486F-942A-B2D4B0880C94}|solutionrelative:.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{D2DDDD54-1056-4141-B559-1379B9C19717}|Billing.Sales.Backend.DataContext.EFCore\\Billing.Sales.Backend.DataContext.EFCore.csproj|c:\\users\\my pc\\source\\repos\\billing\\billing.sales.backend.datacontext.efcore\\migrations\\20251204213526_inicial1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D2DDDD54-1056-4141-B559-1379B9C19717}|Billing.Sales.Backend.DataContext.EFCore\\Billing.Sales.Backend.DataContext.EFCore.csproj|solutionrelative:billing.sales.backend.datacontext.efcore\\migrations\\20251204213526_inicial1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -34,60 +38,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 4,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "20251204213526_Inicial1.cs",
-              "DocumentMoniker": "C:\\Users\\MY PC\\source\\repos\\Billing\\Billing.Sales.Backend.DataContext.EFCore\\Migrations\\20251204213526_Inicial1.cs",
-              "RelativeDocumentMoniker": "Billing.Sales.Backend.DataContext.EFCore\\Migrations\\20251204213526_Inicial1.cs",
-              "ToolTip": "C:\\Users\\MY PC\\source\\repos\\Billing\\Billing.Sales.Backend.DataContext.EFCore\\Migrations\\20251204213526_Inicial1.cs",
-              "RelativeToolTip": "Billing.Sales.Backend.DataContext.EFCore\\Migrations\\20251204213526_Inicial1.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-04T21:35:27.239Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "OrderConfigurations.cs",
-              "DocumentMoniker": "C:\\Users\\MY PC\\source\\repos\\Billing\\Billing.Sales.Backend.DataContext.EFCore\\Configurations\\OrderConfigurations.cs",
-              "RelativeDocumentMoniker": "Billing.Sales.Backend.DataContext.EFCore\\Configurations\\OrderConfigurations.cs",
-              "ToolTip": "C:\\Users\\MY PC\\source\\repos\\Billing\\Billing.Sales.Backend.DataContext.EFCore\\Configurations\\OrderConfigurations.cs",
-              "RelativeToolTip": "Billing.Sales.Backend.DataContext.EFCore\\Configurations\\OrderConfigurations.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAA5wAkAAAAcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-04T21:24:22.253Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "OrderDetailsConfigurations.cs",
-              "DocumentMoniker": "C:\\Users\\MY PC\\source\\repos\\Billing\\Billing.Sales.Backend.DataContext.EFCore\\Configurations\\OrderDetailsConfigurations.cs",
-              "RelativeDocumentMoniker": "Billing.Sales.Backend.DataContext.EFCore\\Configurations\\OrderDetailsConfigurations.cs",
-              "ToolTip": "C:\\Users\\MY PC\\source\\repos\\Billing\\Billing.Sales.Backend.DataContext.EFCore\\Configurations\\OrderDetailsConfigurations.cs",
-              "RelativeToolTip": "Billing.Sales.Backend.DataContext.EFCore\\Configurations\\OrderDetailsConfigurations.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-04T21:21:27.247Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "ProductsConfigurations.cs",
-              "DocumentMoniker": "C:\\Users\\MY PC\\source\\repos\\Billing\\Billing.Sales.Backend.DataContext.EFCore\\Configurations\\ProductsConfigurations.cs",
-              "RelativeDocumentMoniker": "Billing.Sales.Backend.DataContext.EFCore\\Configurations\\ProductsConfigurations.cs",
-              "ToolTip": "C:\\Users\\MY PC\\source\\repos\\Billing\\Billing.Sales.Backend.DataContext.EFCore\\Configurations\\ProductsConfigurations.cs",
-              "RelativeToolTip": "Billing.Sales.Backend.DataContext.EFCore\\Configurations\\ProductsConfigurations.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAqwCQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-04T21:19:54.431Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
@@ -106,7 +58,69 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 0,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\MY PC\\source\\repos\\Billing\\.gitignore",
+              "RelativeDocumentMoniker": ".gitignore",
+              "ToolTip": "C:\\Users\\MY PC\\source\\repos\\Billing\\.gitignore",
+              "RelativeToolTip": ".gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAG/SURBVDhPrZRNTgIxFMerDIaEhHgU97JxwUKGGaNeQJdyCY0XUBDWGhg4AB\u002BuvQk7OQCRFTP1fXWmMxUMCT94ee177eu/LVQdFK31kTSJ0WgEIa0SMJ2A6QTHcF9iicQqlYpa/6zv2\u002B2HD5nuEkWR/l4udRzHZBtjGzFor1YrPR6P9WKx0MNhpN96vTuZThyLJ1AJLK/iJFFxjBanBsXIozqkWq2qev1c1Wq19063e0ZBwBNP4JaQ6WRC/i8ajQb5wWBAvnxyghpOqQPkC8L5IEEQKjgxaqOTFsCd65tb6nmlkur1\u002BxwXCgX58KfT7QptwvCK52wrSLcJvtUKOABkQ6HFXwbGsmMRBkchzpjNphLZDSrEn5G1qnsp\u002BPEtheloXouRnXDTTjhb5tXmeyg0IgzuliHp\u002By0OANbiOCDXp1IYo3mMUxBT8/mMA/8QhGH6ZzC4Zwi5ZqoQB9M3h62I/\u002B/SAQpniBmtPvdQyGeYUdgyX8pl05eIBSxmTzQYEYbc42AuJQWLGJNQEcrJG4A4BTHneSW2sqfKOyybkxXMPbAvrx3IsyLzkPJFmUcWYtDntjG6lIvnp8cvKXNIlPoFvstpJRlQPIAAAAAASUVORK5CYII=",
+              "WhenOpened": "2025-12-04T21:46:15.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20251204213526_Inicial1.cs",
+              "DocumentMoniker": "C:\\Users\\MY PC\\source\\repos\\Billing\\Billing.Sales.Backend.DataContext.EFCore\\Migrations\\20251204213526_Inicial1.cs",
+              "RelativeDocumentMoniker": "Billing.Sales.Backend.DataContext.EFCore\\Migrations\\20251204213526_Inicial1.cs",
+              "ToolTip": "C:\\Users\\MY PC\\source\\repos\\Billing\\Billing.Sales.Backend.DataContext.EFCore\\Migrations\\20251204213526_Inicial1.cs",
+              "RelativeToolTip": "Billing.Sales.Backend.DataContext.EFCore\\Migrations\\20251204213526_Inicial1.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T21:35:27.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderConfigurations.cs",
+              "DocumentMoniker": "C:\\Users\\MY PC\\source\\repos\\Billing\\Billing.Sales.Backend.DataContext.EFCore\\Configurations\\OrderConfigurations.cs",
+              "RelativeDocumentMoniker": "Billing.Sales.Backend.DataContext.EFCore\\Configurations\\OrderConfigurations.cs",
+              "ToolTip": "C:\\Users\\MY PC\\source\\repos\\Billing\\Billing.Sales.Backend.DataContext.EFCore\\Configurations\\OrderConfigurations.cs",
+              "RelativeToolTip": "Billing.Sales.Backend.DataContext.EFCore\\Configurations\\OrderConfigurations.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAA5wAkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T21:24:22.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderDetailsConfigurations.cs",
+              "DocumentMoniker": "C:\\Users\\MY PC\\source\\repos\\Billing\\Billing.Sales.Backend.DataContext.EFCore\\Configurations\\OrderDetailsConfigurations.cs",
+              "RelativeDocumentMoniker": "Billing.Sales.Backend.DataContext.EFCore\\Configurations\\OrderDetailsConfigurations.cs",
+              "ToolTip": "C:\\Users\\MY PC\\source\\repos\\Billing\\Billing.Sales.Backend.DataContext.EFCore\\Configurations\\OrderDetailsConfigurations.cs",
+              "RelativeToolTip": "Billing.Sales.Backend.DataContext.EFCore\\Configurations\\OrderDetailsConfigurations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T21:21:27.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductsConfigurations.cs",
+              "DocumentMoniker": "C:\\Users\\MY PC\\source\\repos\\Billing\\Billing.Sales.Backend.DataContext.EFCore\\Configurations\\ProductsConfigurations.cs",
+              "RelativeDocumentMoniker": "Billing.Sales.Backend.DataContext.EFCore\\Configurations\\ProductsConfigurations.cs",
+              "ToolTip": "C:\\Users\\MY PC\\source\\repos\\Billing\\Billing.Sales.Backend.DataContext.EFCore\\Configurations\\ProductsConfigurations.cs",
+              "RelativeToolTip": "Billing.Sales.Backend.DataContext.EFCore\\Configurations\\ProductsConfigurations.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAqwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T21:19:54.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "Customer.cs",
               "DocumentMoniker": "C:\\Users\\MY PC\\source\\repos\\Billing\\Billing.Sales.Backend.BusinessObjects\\POCOEntities\\Customer.cs",
               "RelativeDocumentMoniker": "Billing.Sales.Backend.BusinessObjects\\POCOEntities\\Customer.cs",
@@ -114,12 +128,11 @@
               "RelativeToolTip": "Billing.Sales.Backend.BusinessObjects\\POCOEntities\\Customer.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-04T21:18:47.889Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-04T21:18:47.889Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "CustomerConfigurations.cs",
               "DocumentMoniker": "C:\\Users\\MY PC\\source\\repos\\Billing\\Billing.Sales.Backend.DataContext.EFCore\\Configurations\\CustomerConfigurations.cs",
               "RelativeDocumentMoniker": "Billing.Sales.Backend.DataContext.EFCore\\Configurations\\CustomerConfigurations.cs",
@@ -127,8 +140,7 @@
               "RelativeToolTip": "Billing.Sales.Backend.DataContext.EFCore\\Configurations\\CustomerConfigurations.cs",
               "ViewState": "AgIAABIAAAAAAAAAAAAowCgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-04T21:14:08.702Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-04T21:14:08.702Z"
             }
           ]
         },

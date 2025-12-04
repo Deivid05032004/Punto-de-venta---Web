@@ -9,3 +9,4 @@ C:\Users\MY PC\source\repos\Billing\Billing.Sales.Business.Rules\obj\Debug\net8.
 C:\Users\MY PC\source\repos\Billing\Billing.Sales.Business.Rules\obj\Debug\net8.0\refint\Billing.Sales.Entities.dll
 C:\Users\MY PC\source\repos\Billing\Billing.Sales.Business.Rules\obj\Debug\net8.0\Billing.Sales.Entities.pdb
 C:\Users\MY PC\source\repos\Billing\Billing.Sales.Business.Rules\obj\Debug\net8.0\ref\Billing.Sales.Entities.dll
+C:\Users\MY PC\source\repos\Billing\Billing.Sales.Business.Rules\obj\Debug\net8.0\Billing.Sales.Entities.sourcelink.json

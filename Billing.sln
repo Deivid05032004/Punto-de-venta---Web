@@ -49,6 +49,11 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "DataContexts", "DataContext
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Billing.Sales.Backend.DataContext.EFCore", "Billing.Sales.Backend.DataContext.EFCore\Billing.Sales.Backend.DataContext.EFCore.csproj", "{D2DDDD54-1056-4141-B559-1379B9C19717}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{D733424C-ABEB-486F-942A-B2D4B0880C94}"
+	ProjectSection(SolutionItems) = preProject
+		.gitignore = .gitignore
+	EndProjectSection
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU

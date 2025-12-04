@@ -13,3 +13,4 @@ C:\Users\MY PC\source\repos\Billing\Billing.Sales.Fronend.Business.Objects\obj\D
 C:\Users\MY PC\source\repos\Billing\Billing.Sales.Fronend.Business.Objects\obj\Debug\net8.0\refint\Billing.Sales.Fronend.Business.Objects.dll
 C:\Users\MY PC\source\repos\Billing\Billing.Sales.Fronend.Business.Objects\obj\Debug\net8.0\Billing.Sales.Fronend.Business.Objects.pdb
 C:\Users\MY PC\source\repos\Billing\Billing.Sales.Fronend.Business.Objects\obj\Debug\net8.0\ref\Billing.Sales.Fronend.Business.Objects.dll
+C:\Users\MY PC\source\repos\Billing\Billing.Sales.Fronend.Business.Objects\obj\Debug\net8.0\Billing.Sales.Fronend.Business.Objects.sourcelink.json
